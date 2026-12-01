@@ -27,7 +27,7 @@ def calculate_balance():
   return final_balence
 # Takes the total income and subtracts the total expenses to return the final balance.
 
-def check_budet(total_expenses, spending_limit):
+def check_budget(total_expenses, spending_limit):
   """Checks whether expenses are within the monthly limit."""
   if total_expenses < spending_limit:
     return f" You're final balance is ${final_balance} you are under your spending limit."
@@ -35,3 +35,4 @@ def check_budet(total_expenses, spending_limit):
     return f"You're final balance is ${final_balance} you are at your spending limit."
   else:
     return f"You're final balance is ${final_balance} you have exxceeded your spending limit."
+
