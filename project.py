@@ -93,7 +93,7 @@ def get_spending_limit():
     try:
       spending_limit = float(input("Enter your monthly spending limit: $"))
 
-      if 0 <= spending_limit < float("inf"):
+      if 0 < spending_limit < float("inf"):
         return spending_limit
 
       else:
@@ -105,7 +105,7 @@ def get_spending_limit():
 def calculate_balance(total_income, total_expenses):
   final_balance = total_income - total_expenses
   return final_balance
-# Takes the total income and subtracts the total expenses to return the final balance. ""'
+# Takes the total income and subtracts the total expenses to return the final balance.
 
 def check_budget(total_expenses, spending_limit):
   """Checks whether expenses are within the monthly limit."""
@@ -116,15 +116,15 @@ def check_budget(total_expenses, spending_limit):
   else:
     return "Over your budget"
 
-def get_expenses_by_catagory(budget):
+def get_expenses_by_category(budget):
   """Organize expenses into a dictionary by category."""
   catagories = {}
 
-    for expense in budget.expenses:
-      catagory = expense["catagory"]
+  for expense in budget.expenses:
+    category = expense["catagory"]
 
-    catagories[catagory]= (catagories.get(catagory, 0) + expense["amount"])
-    return catagories
+    categories[catagory]= (categories.get(category, 0) + expense["amount"])
+  return categories
 
 def generate_summary(month, total_income, total_expenses, spending_limit, expenses):
   """Displays a readable monthly budget report."""
@@ -154,4 +154,4 @@ def generate_summary(month, total_income, total_expenses, spending_limit, expens
     so that the amount can be formatted to the right without exceeding 30 spaces."""
   print("="*30 + "\n")
 
-main
+if_name_main == "_main_":
