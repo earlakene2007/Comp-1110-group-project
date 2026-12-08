@@ -1,5 +1,6 @@
 # Monthly Budget Tracker
 #### Repository: https://github.com/earlakene2007/Comp-1110-group-project.git
+#### Interactive app: https://ai.studio/apps/7dfe4055-02e9-43f1-9069-e12b0938ee1a
 ## Description:
 Users will enter their income, set a monthly limit, and record expenses under different categories. The program will calculate total monthly income, total expenses, and the remaining balance. It will also show spending by category and tell users whether they have exceeded their spending limit.
 ## Functions:
