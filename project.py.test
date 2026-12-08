@@ -1,1 +1,5 @@
+from earlakene2007-patch-1 import calculate_balance, check_budget, generate_summary
 
+# Test 1: Calculate balance
+def test_calculate_balance():
+  asser
