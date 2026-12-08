@@ -6,8 +6,8 @@ class Monthlybudget:
         """Create a budget with empty income and expense records."""
         self.month = month
         self.spending_limit = spending_limit
-        self.income = 
-        self.expenses = 
+        self.income = []
+        self.expenses = []
 
 
 # Gurraj's function 
@@ -42,4 +42,43 @@ def calculate_total_income(budget):
     for amount in budget.income:
         total = total + amount
 
+    return total
+
+
+def add_expense(budget, amount, category):
+    """Record a valid expense and return whether it was added."""
+    valid_amount = validate_amount(amount)
+    if valid_amount is None:
+        return False
+
+    if not isinstance(category, str):
+        return False
+
+    category = category.strip().lower()
+    if not category:
+        return False
+
+    expense = {"amount": valid_amount, "category": category}
+    budget.expenses.append(expense)
+    return True
+
+
+def calculate_total_expenses(budget):
+    """Return the total amount of all recorded expenses."""
+    total = 0
+    for expense in budget.expenses:
+        total = total + expense["amount"]
+    return total
+
+
+def calculate_category_total(budget, category):
+    """Return the total amount spent in the requested category."""
+    if not isinstance(category, str):
+        return 0
+
+    category = category.strip().lower()
+    total = 0
+    for expense in budget.expenses:
+        if expense["category"] == category:
+            total = total + expense["amount"]
     return total
