@@ -83,27 +83,29 @@ def calculate_category_total(budget, category):
             total = total + expense["amount"]
     return total
 
-
-
-
         
-        
-
-
-
-
-
-
-
-
-
-
 #Earl's Function
+
+def get_spending_limit():
+  """Asks for the user's monthly spending limit"""
+
+  while True:
+    try:
+      spending_limit = float(input("Enter your monthly spending limit: $"))
+
+      if 0 <= spending_limit < float("inf"):
+        return spending_limit
+
+      else:
+        print("Please enter a valid positive amount")
+
+    except ValueError:
+      print("Invalid input. Please enter a number.")
 
 def calculate_balance(total_income, total_expenses):
   final_balance = total_income - total_expenses
   return final_balance
-# Takes the total income and subtracts the total expenses to return the final balance.
+# Takes the total income and subtracts the total expenses to return the final balance. ""'
 
 def check_budget(total_expenses, spending_limit):
   """Checks whether expenses are within the monthly limit."""
@@ -114,9 +116,21 @@ def check_budget(total_expenses, spending_limit):
   else:
     return "Over your budget"
 
+def get_expenses_by_catagory(budget):
+  """Organize expenses into a dictionary by category."""
+  catagories = {}
+
+    for expense in budget.expenses:
+      catagory = expense["catagory"]
+
+    catagories[catagory]= (catagories.get(catagory, 0) + expense["amount"])
+    return catagories
+
 def generate_summary(month, total_income, total_expenses, spending_limit, expenses):
   """Displays a readable monthly budget report."""
 
+
+  
   balance = calculate_balance(total_income, total_expenses)
   budget_status = check_budget(total_expenses, spending_limit)
   print("\n==============================")
@@ -129,7 +143,7 @@ def generate_summary(month, total_income, total_expenses, spending_limit, expens
   print(f"Total Expenses:{f'${total_expenses:,.2f}':>15}")
   print(f"Balance:{f'${balance:,.2f}':>20}")
   print(f"Spending Limit:{f'${spending_limit:,.2f}':>15}")
-  print(f"Budget Status:{f'${budget_status:>16}")
+  print(f"Budget Status:{budget_status:>16}")
 
   print("\nSpending by Category:")
   for category, amount in expenses.items():
