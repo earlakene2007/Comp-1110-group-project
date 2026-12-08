@@ -1,7 +1,13 @@
 from project import calculate_balance, check_budget, generate_summary
 
-# Test 1: Calculate balance
+# Test 1: Calculate balance.
 def test_calculate_balance():
   assert calculate_balance(3000,2000) == 1000
   assert calculate_balance(1500,500) == 1000
   assert calculate_balance(1000,1200) == -200
+
+# Test 2: Check total expenses against spending limit.
+def test_check_budget():
+  assert check_budget(500, 1000) == ""
+  assert check_budget(1000, 1000) == ""
+  assert check_budget(1200, 1000) == ""
