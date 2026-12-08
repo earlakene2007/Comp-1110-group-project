@@ -1,6 +1,6 @@
 #"Track income and expenses for a monthly budget."
 
-class Monthlybudget:
+class MonthlyBudget:
   #"Store the information for one monthly budget."
   def __init__(self, month, spending_limit):
     #"""Create a budget with empty income and expense records."""
@@ -141,7 +141,7 @@ def generate_summary(month, total_income, total_expenses, spending_limit, expens
   print("-"*40)
   print(f"Total Income:{f'${total_income:,.2f}':>27}")
   print(f"Total Expenses:{f'${total_expenses:,.2f}':>25}")
-  print(f"Balance:{f'${balance:,.2f}':>30}")
+  print(f"Balance:{f'${balance:,.2f}':>32}")
   print(f"Spending Limit:{f'${spending_limit:,.2f}':>25}")
   print(f"Budget Status:{budget_status:>26}")
 
@@ -163,7 +163,7 @@ def main():
 
   spending_limit = get_spending_limit()
 
-  budget = Monthlybudget(month, spending_limit)
+  budget = MonthlyBudget(month, spending_limit)
 
   """Enters income"""
   print("\nEnter your income.")
@@ -175,10 +175,10 @@ def main():
       break
 
     if add_income(budget, amount):
-      print("Income addition valid.")
+      print("Succesfull income addition.")
 
     else:
-      print("Income additon invalid. Try again")
+      print("Failed income addition. Please try again with a positive real number.")
   
   """Enters expenses"""
   print("\nEnter your your expenses.")
@@ -192,9 +192,9 @@ def main():
     category = input("Enter expense category: ")
 
     if add_expense(budget, amount, category):
-      print("Expense addition valid.")
+      print("Succesfull expense addition. ")
     else:
-      print("Expense addition invalid. Try again")
+      print("Failed expense addition. Please try again with a positive real number.")
 
   """ Calculate Totals"""
   total_income = calculate_total_income(budget)
