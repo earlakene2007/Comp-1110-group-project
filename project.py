@@ -23,15 +23,15 @@ class Monthlybudget:
 #Earl's Function
 
 def calculate_balance(total_income, total_expenses):
-  final_total = total_income - total_expense
-  return final_balence
+  final_balance = total_income - total_expenses
+  return final_balance
 # Takes the total income and subtracts the total expenses to return the final balance.
 
 def check_budget(total_expenses, spending_limit):
   """Checks whether expenses are within the monthly limit."""
   if total_expenses < spending_limit:
-    return "Within yout budget"
-  elif total_expenses == spending_limits:
+    return "Within your budget"
+  elif total_expenses == spending_limit:
     return "At your budget limit"
   else:
     return "Over your budget"
@@ -51,7 +51,7 @@ def generate_summary(month, total_income, total_expenses, spending_limit, expens
   print(f"Total Expenses:{f'${total_expenses:,.2f}':>15}")
   print(f"Remaining:{f'${balance:,.2f}':>20}")
   print(f"Spending Limit:{f'${spending_limit:,.2f}':>15}")
-  print(f"Budget Status:{f'${budget_status:,.2f}':>16}")
+  print(f"Budget Status:{f'${budget_status:>16}")
 
   print("\nSpending by Category:")
   for category, amount in expenses.items():
@@ -59,5 +59,5 @@ def generate_summary(month, total_income, total_expenses, spending_limit, expens
     right_part = f"${amount:.2f}"
     print(f"{left_part}{right_part:>{30 - len(left_part)}}")
     """left_part is used to determine the length of the category
-    so that the amount can be formated to the right without exceeding 30 spaces."""
-  print("==============================\n")
+    so that the amount can be formatted to the right without exceeding 30 spaces."""
+  print("="*30 + "\n")
