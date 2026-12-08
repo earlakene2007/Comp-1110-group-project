@@ -1,5 +1,7 @@
-from earlakene2007-patch-1 import calculate_balance, check_budget, generate_summary
+from project import calculate_balance, check_budget, generate_summary
 
 # Test 1: Calculate balance
 def test_calculate_balance():
-  asser
+  assert calculate_balance(3000,2000) == 1000
+  assert calculate_balance(1500,500) == 1000
+  assert calculate_balance(1000,1200) == -200
