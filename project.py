@@ -9,7 +9,44 @@ class Monthlybudget:
         self.income = 
         self.expenses = 
 
+# Gurraj's function 
+def validate_amount(text):
+    """Return a positive amount, or None if the input is invalid."""
+    try:
+        amount = float(text)
+    except (ValueError, TypeError):
+        return None
 
+    if 0 < amount < float("inf"):
+        return amount
+
+    return None
+
+
+def add_income(budget, amount):
+    """Add valid income and return whether it was added."""
+    valid_amount = validate_amount(amount)
+
+    if valid_amount is None:
+        return False
+
+    budget.income.append(valid_amount)
+    return True
+
+
+def calculate_total_income(budget):
+    """Return the total of all recorded income."""
+    total = 0
+
+    for amount in budget.income:
+        total = total + amount
+
+    return total
+main
+
+
+        
+        
 
 
 
@@ -61,3 +98,4 @@ def generate_summary(month, total_income, total_expenses, spending_limit, expens
     """left_part is used to determine the length of the category
     so that the amount can be formatted to the right without exceeding 30 spaces."""
   print("="*30 + "\n")
+
