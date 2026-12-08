@@ -35,7 +35,7 @@ def add_income(budget, amount):
 
 
 def calculate_total_income(budget):
-    """Return the total of all recorded income."""
+  """Return the total of all recorded income."""
     total = 0
 
     for amount in budget.income:
@@ -118,7 +118,7 @@ def check_budget(total_expenses, spending_limit):
 
 def get_expenses_by_category(budget):
   """Organize expenses into a dictionary by category."""
-  catagories = {}
+  categories = {}
 
   for expense in budget.expenses:
     category = expense["catagory"]
@@ -133,25 +133,73 @@ def generate_summary(month, total_income, total_expenses, spending_limit, expens
   
   balance = calculate_balance(total_income, total_expenses)
   budget_status = check_budget(total_expenses, spending_limit)
-  print("\n==============================")
+  print("\n========================================")
   text= "MONTHLY SUMMARY"
-  print(f"{text:^30}")
+  print(f"{text:^40}")
   print("="*30)
   print("Month:", month)
   print("-"*30)
-  print(f"Total Income:{f'${total_income:,.2f}':>17}")
-  print(f"Total Expenses:{f'${total_expenses:,.2f}':>15}")
-  print(f"Balance:{f'${balance:,.2f}':>20}")
-  print(f"Spending Limit:{f'${spending_limit:,.2f}':>15}")
-  print(f"Budget Status:{budget_status:>16}")
+  print(f"Total Income:{f'${total_income:,.2f}':>27}")
+  print(f"Total Expenses:{f'${total_expenses:,.2f}':>25}")
+  print(f"Balance:{f'${balance:,.2f}':>30}")
+  print(f"Spending Limit:{f'${spending_limit:,.2f}':>25}")
+  print(f"Budget Status:{budget_status:>26}")
 
   print("\nSpending by Category:")
   for category, amount in expenses.items():
     left_part = f"{category}: "
     right_part = f"${amount:.2f}"
-    print(f"{left_part}{right_part:>{30 - len(left_part)}}")
+    print(f"{left_part}{right_part:>{40 - len(left_part)}}")
     """left_part is used to determine the length of the category
-    so that the amount can be formatted to the right without exceeding 30 spaces."""
+    so that the amount can be formatted to the right without exceeding 40 spaces."""
   print("="*30 + "\n")
+"""Main function"""
+def main():
+  print("MONTHLY BUDGET TRACKER")
 
+  month = input("Enter the month: ")
+
+  spending_limit = get_spending_limit()
+
+  budget = Monthlybudget(month, spending_limit)
+
+  """Enters income"""
+  print("\nEnter your income.")
+  print("Type 'finish' when finished.")
+
+  while True:
+    amount = input("Enter income amount: $")    
+    if amount.lower() == "finish":
+      break
+
+    if add_income(budget, amount):
+      print("Income addition valid.")
+
+    else:
+      print("Income additon invalid. Try again")
+  
+  """Enters expenses"""
+  print("nEnter your your expenses.")
+  print("Type 'finish' when finished.")
+
+  while True:
+    amount = input("Enter expense amount: $")    
+    if amount.lower() == "finish":
+      break
+
+    category = input("Enter expense cateory: ")
+
+  if add_expense(budget, amount, category):
+    print("Expense addition valid.")
+  else:
+    print("Expense addition invalid. Try again")
+
+  """ Enter expenses"""
+  total_income = calculate_total_income(budget)
+  total_expenses = calculate_total_expenses(budget)
+
+  "Display final summary"""
+  generate_summary(month, total_income, total_expenses, spending_limit, expenses)
+"Runs the program"""
 if_name_main == "_main_":
+  main()
