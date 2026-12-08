@@ -86,7 +86,7 @@ def generate_summary(month, total_income, total_expenses, spending_limit, expens
   print("-"*30)
   print(f"Total Income:{f'${total_income:,.2f}':>17}")
   print(f"Total Expenses:{f'${total_expenses:,.2f}':>15}")
-  print(f"Remaining:{f'${balance:,.2f}':>20}")
+  print(f"Balance:{f'${balance:,.2f}':>20}")
   print(f"Spending Limit:{f'${spending_limit:,.2f}':>15}")
   print(f"Budget Status:{f'${budget_status:>16}")
 
