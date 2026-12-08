@@ -2,46 +2,46 @@
 
 class Monthlybudget:
   #"Store the information for one monthly budget."
- def __init__(self, month, spending_limit):
-        #"""Create a budget with empty income and expense records."""
-        self.month = month
-        self.spending_limit = spending_limit
-        self.income = []
-        self.expenses = []
+  def __init__(self, month, spending_limit):
+    #"""Create a budget with empty income and expense records."""
+    self.month = month
+    self.spending_limit = spending_limit
+    self.income = []
+    self.expenses = []
 
 # Gurraj's function 
 def validate_amount(text):
-    """Return a positive amount, or None if the input is invalid."""
-    try:
-        amount = float(text)
-    except (ValueError, TypeError):
-        return None
-
-    if 0 < amount < float("inf"):
-        return amount
-
+  """Return a positive amount, or None if the input is invalid."""
+  try:
+    amount = float(text)
+  except (ValueError, TypeError):
     return None
+
+  if 0 < amount < float("inf"):
+    return amount
+
+  return None
 
 
 def add_income(budget, amount):
-    """Add valid income and return whether it was added."""
-    valid_amount = validate_amount(amount)
+  """Add valid income and return whether it was added."""
+  valid_amount = validate_amount(amount)
 
-    if valid_amount is None:
-        return False
+  if valid_amount is None:
+    return False
 
-    budget.income.append(valid_amount)
-    return True
+  budget.income.append(valid_amount)
+  return True
 
 
 def calculate_total_income(budget):
   """Return the total of all recorded income."""
-    total = 0
+  total = 0
 
-    for amount in budget.income:
-        total = total + amount
+  for amount in budget.income:
+    total = total + amount
 
-    return total
+  return total
 
 #Issac's Functions
 
@@ -121,9 +121,9 @@ def get_expenses_by_category(budget):
   categories = {}
 
   for expense in budget.expenses:
-    category = expense["catagory"]
+    category = expense["category"]
 
-    categories[catagory]= (categories.get(category, 0) + expense["amount"])
+    categories[category]= (categories.get(category, 0) + expense["amount"])
   return categories
 
 def generate_summary(month, total_income, total_expenses, spending_limit, expenses):
@@ -136,9 +136,9 @@ def generate_summary(month, total_income, total_expenses, spending_limit, expens
   print("\n========================================")
   text= "MONTHLY SUMMARY"
   print(f"{text:^40}")
-  print("="*30)
+  print("="*40)
   print("Month:", month)
-  print("-"*30)
+  print("-"*40)
   print(f"Total Income:{f'${total_income:,.2f}':>27}")
   print(f"Total Expenses:{f'${total_expenses:,.2f}':>25}")
   print(f"Balance:{f'${balance:,.2f}':>30}")
@@ -152,7 +152,9 @@ def generate_summary(month, total_income, total_expenses, spending_limit, expens
     print(f"{left_part}{right_part:>{40 - len(left_part)}}")
     """left_part is used to determine the length of the category
     so that the amount can be formatted to the right without exceeding 40 spaces."""
-  print("="*30 + "\n")
+  print("="*40 + "\n")
+
+  
 """Main function"""
 def main():
   print("MONTHLY BUDGET TRACKER")
@@ -179,27 +181,35 @@ def main():
       print("Income additon invalid. Try again")
   
   """Enters expenses"""
-  print("nEnter your your expenses.")
+  print("\nEnter your your expenses.")
   print("Type 'finish' when finished.")
 
   while True:
-    amount = input("Enter expense amount: $")    
+    amount = input("\nEnter expense amount: $")    
     if amount.lower() == "finish":
       break
 
-    category = input("Enter expense cateory: ")
+    category = input("Enter expense category: ")
 
-  if add_expense(budget, amount, category):
-    print("Expense addition valid.")
-  else:
-    print("Expense addition invalid. Try again")
+    if add_expense(budget, amount, category):
+      print("Expense addition valid.")
+    else:
+      print("Expense addition invalid. Try again")
 
-  """ Enter expenses"""
+  """ Calculate Totals"""
   total_income = calculate_total_income(budget)
   total_expenses = calculate_total_expenses(budget)
+  expenses = get_expenses_by_category(budget)
 
-  "Display final summary"""
-  generate_summary(month, total_income, total_expenses, spending_limit, expenses)
-"Runs the program"""
-if_name_main == "_main_":
+  """Display final summary"""
+  generate_summary(
+    month, 
+    total_income, 
+    total_expenses, 
+    spending_limit, 
+    expenses
+  )
+"""Runs the program"""
+
+if __name__ == "__main__":
   main()
