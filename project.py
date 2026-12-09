@@ -164,12 +164,13 @@ def main():
     "July", "August", "September", "October", "November", "December"
   )
 
+  while True
   month = input("Enter the month: ").strip().capitalize()
 
   if month in valid_months:
     print(month) 
-  else:
-    print("Please enter a valid month.")
+    break
+  print("Please enter a valid month.")
     """Makes sure the month input is a valid month and capitalizes the input."""
 
   spending_limit = get_spending_limit()
