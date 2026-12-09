@@ -37,4 +37,9 @@ Gurraj's:
   - Python documentation — Python syntax, functions, classes, and data structures.
   - How to use GitHub: https://www.youtube.com/watch?v=0IkPdwGrpCc
   - pytest documentation — Writing and running automated tests.
-  - ChatGPT and Google Copilot for formatting, website, and general information. 
+  - ChatGPT and Google Copilot for formatting, website, and general information.
+    
+    **Isaac Bastford**
+
+- **OpenAI ChatGPT** generated draft code for `add_expense()`, `calculate_total_expenses()`, and `calculate_category_total()` in `project.py`. It also provided pytest examples for those functions and helped troubleshoot the test setup.
+- **COMP 1110 Group Final Project instructions, Quan Nguyen, Thompson Rivers University** — Used to check the required file names, pytest requirements, and how to document individual contributions.
