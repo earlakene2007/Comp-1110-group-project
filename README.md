@@ -1,5 +1,5 @@
 # Monthly Budget Tracker
-### Team: Earl, Gurraj, Issac - COMP 1110, Fall 2026
+### Team: Earl, Gurraj, Isaac - COMP 1110, Fall 2026
 #### Repository: https://github.com/earlakene2007/Comp-1110-group-project.git
 #### Interactive app: https://ai.studio/apps/7dfe4055-02e9-43f1-9069-e12b0938ee1a
 ## Description:
@@ -10,7 +10,7 @@ This project is a monthly budget tracker that tracks, organizes, analyzes, and r
 - validate_amount(): Makes sure the amount input is positive or none if invalid.
 - add_income(): adds income to the monthly budget, ie what the program will compare the total monthly expenses to.
 - calculate_total_income(): calculates the sum of the recorded income.
-# Issac's Functions:
+# Isaac's Functions:
 - add_expense(): adds the expense with its category.
 - calculate_total_expense(): calculates the sum of all the monthly expenses.
 - calculate_category_total(): Returns the amount in each category.
@@ -39,8 +39,10 @@ Gurraj's:
   - How to use GitHub: https://www.youtube.com/watch?v=0IkPdwGrpCc
   - pytest documentation — Writing and running automated tests.
   - ChatGPT and Google Copilot for formatting, website, and general information.
-    
-Isaac Bastford's
 
-- OpenAI ChatGPT generated draft code for `add_expense()`, `calculate_total_expenses()`, and `calculate_category_total()` in `project.py`. It also provided pytest examples for those functions and helped troubleshoot the test setup.
-- COMP 1110 Group Final Project instructions, Quan Nguyen, Thompson Rivers University** — Used to check the required file names, pytest requirements, and how to document individual contributions.
+Isaac's:
+- Python documentation on lists and dictionaries — Helped me understand how `budget.expenses` stores each expense as a record with an amount and a category. https://docs.python.org/3/tutorial/datastructures.html
+- Python documentation on `for` loops — Helped me understand how my functions go through expense records one at a time to calculate totals. https://docs.python.org/3/tutorial/controlflow.html#for-statements
+- Python documentation on string methods — Helped me understand how `.strip()` removes spaces from the ends of category names and `.lower()` converts them to lowercase. https://docs.python.org/3/library/stdtypes.html#string-methods
+- pytest documentation — Used as a reference for testing expense recording, total expenses, and spending by category. https://docs.pytest.org/
+- OpenAI ChatGPT — Provided draft code and pytest examples for `add_expense()`, `calculate_total_expenses()`, and `calculate_category_total()`. It also helped me troubleshoot my test setup. https://chatgpt.com/
