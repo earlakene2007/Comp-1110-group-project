@@ -22,8 +22,8 @@ Earl's Functions:
 Group Effort:
 - def main(): Main function that inputs the values for the other functions.
 ## Known limitations
-The program does not determine whether the month input is valid. i.e., december, December and any spelling mistakes appear in the final report. *Only for the month.
-The program does not allow users to subtract any inputs.
+The program is picky when inputting months. It will not allow misspelled or abbreviated months (ex., "Dec" or "Deccember") and will ask for a valid month.
+The program does not allow users to subtract any inputs and will not allow numerical inputs with commas. Ex. 1,200 or 24,500.
 ## Sources:
 Earl's:
 - Tutorial for GitHub: https://www.youtube.com/watch?v=a9u2yZvsqHA
