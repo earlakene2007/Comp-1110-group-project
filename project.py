@@ -159,7 +159,18 @@ def generate_summary(month, total_income, total_expenses, spending_limit, expens
 def main():
   print("MONTHLY BUDGET TRACKER")
 
-  month = input("Enter the month: ")
+  valid_months = (
+    "January", "February", "March", "April", "May", "June",
+    "July", "August", "September", "October", "November", "December"
+  )
+
+  month = input("Enter the month: ").strip().capitalize()
+
+  if month in valid_months:
+    print(month) 
+  else:
+    print("Please enter a valid month.")
+    """Makes sure the month input is a valid month and capitalizes the input."""
 
   spending_limit = get_spending_limit()
 
