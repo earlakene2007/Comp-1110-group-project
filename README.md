@@ -5,21 +5,22 @@
 ## Description:
 This project is a monthly budget tracker that tracks, organizes, analyzes, and reports on a user's expenses, spending limit, and income. Users can enter monthly incomes, set a monthly spending limit, and record expenses by category. The program will calculate total monthly income, total expenses, and the remaining balance. It will also show spending by category and tell users whether they have exceeded their spending limit.
 ## Functions:
-Gurraj's Functions:
+
+# Gurraj's Functions:
 - validate_amount(): Makes sure the amount input is positive or none if invalid.
 - add_income(): adds income to the monthly budget, ie what the program will compare the total monthly expenses to.
 - calculate_total_income(): calculates the sum of the recorded income.
-Issac's Functions:
+# Issac's Functions:
 - add_expense(): adds the expense with its category.
 - calculate_total_expense(): calculates the sum of all the monthly expenses.
 - calculate_category_total(): Returns the amount in each category.
-Earl's Functions:
+# Earl's Functions:
 - get_spending_limit(): Asks the user for a spending limit.
 - calculate_balance(): calculates the total income minus the total expenses.
 - check_budget(): compares the final balance against the monthly budget.
 - get_expenses_by_category(): Organizes the user's expenses into categories.
 - generate_summary(): Generates a readable summary of income, spending limit, expenses, and expenses broken down by category.
-Group Effort:
+# Group Effort:
 - def main(): Main function that inputs the values for the other functions.
 ## Known limitations
 The program is picky when inputting months. It will not allow misspelled or abbreviated months (ex., "Dec" or "Deccember") and will ask for a valid month.
