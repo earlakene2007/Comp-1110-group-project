@@ -40,7 +40,7 @@ Gurraj's:
   - pytest documentation — Writing and running automated tests.
   - ChatGPT and Google Copilot for formatting, website, and general information.
     
-    **Isaac Bastford**
+Isaac Bastford's
 
-- **OpenAI ChatGPT** generated draft code for `add_expense()`, `calculate_total_expenses()`, and `calculate_category_total()` in `project.py`. It also provided pytest examples for those functions and helped troubleshoot the test setup.
-- **COMP 1110 Group Final Project instructions, Quan Nguyen, Thompson Rivers University** — Used to check the required file names, pytest requirements, and how to document individual contributions.
+- OpenAI ChatGPT generated draft code for `add_expense()`, `calculate_total_expenses()`, and `calculate_category_total()` in `project.py`. It also provided pytest examples for those functions and helped troubleshoot the test setup.
+- COMP 1110 Group Final Project instructions, Quan Nguyen, Thompson Rivers University** — Used to check the required file names, pytest requirements, and how to document individual contributions.
