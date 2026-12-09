@@ -1,5 +1,5 @@
 # Monthly Budget Tracker
-### Team: Earl, Gurag, Issac - COMP 1110, Fall 2026
+### Team: Earl, Gurraj, Issac - COMP 1110, Fall 2026
 #### Repository: https://github.com/earlakene2007/Comp-1110-group-project.git
 #### Interactive app: https://ai.studio/apps/7dfe4055-02e9-43f1-9069-e12b0938ee1a
 ## Description:
