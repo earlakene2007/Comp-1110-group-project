@@ -194,11 +194,11 @@ def main():
   
   """Enters expenses"""
   print("\nEnter your your expenses.")
-  print("Type 'finish' when finished.")
+  print("Type 'next' when finished.")
 
   while True:
     amount = input("\nEnter expense amount: $")    
-    if amount.lower() == "finish":
+    if amount.lower() == "next":
       break
 
     category = input("Enter expense category: ")
