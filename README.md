@@ -31,3 +31,10 @@ Earl's:
 - Tutorial for while loops: https://www.youtube.com/watch?v=x6L-QdezfaY&t=1s
 - Tutorial for lists: https://www.youtube.com/watch?v=DUnY6l482Lk&t=8s
 - Google Copilot and ChatGPT for indentation, formatting and general unseen errors and inquiries.
+
+Gurraj's:
+- Quan Nguyen, COMP 1110 Group Final Project instructions, Thompson Rivers University — Used to guide the project structure, testing requirements, documentation, and teamwork.
+  - Python documentation — Python syntax, functions, classes, and data structures.
+  - How to use GitHub: https://www.youtube.com/watch?v=0IkPdwGrpCc
+  - pytest documentation — Writing and running automated tests.
+  - ChatGPT and Google Copilot for formatting, website, and general information. 
