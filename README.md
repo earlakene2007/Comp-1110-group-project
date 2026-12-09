@@ -5,7 +5,7 @@
 ## Description:
 This project is a monthly budget tracker that tracks, organizes, analyzes, and reports on a user's expenses, spending limit, and income. Users can enter monthly incomes, set a monthly spending limit, and record expenses by category. The program will calculate total monthly income, total expenses, and the remaining balance. It will also show spending by category and tell users whether they have exceeded their spending limit.
 ## Functions:
-Gurag's Functions:
+Gurraj's Functions:
 - validate_amount(): Makes sure the amount input is positive or none if invalid.
 - add_income(): adds income to the monthly budget, ie what the program will compare the total monthly expenses to.
 - calculate_total_income(): calculates the sum of the recorded income.
